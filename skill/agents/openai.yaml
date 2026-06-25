@@ -1,0 +1,7 @@
+interface:
+  display_name: "AnySearch 弹性资料检索"
+  short_description: "大型资料检索与 AnySearch 超时恢复工作流"
+  default_prompt: "使用 $anysearch-resilient-research 完成大型资料检索，并在 AnySearch 偶发超时时保留部分结果、缩小查询后继续。"
+
+policy:
+  allow_implicit_invocation: true
